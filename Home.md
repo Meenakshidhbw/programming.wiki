@@ -1,4 +1,4 @@
-Welcome to the programming wiki!
+Hello World in java.
 
 This is a simple Java program that shows the classic "Hello, World!" example. It has a class called HelloWorld with a main method. Inside it, the System.out.println command prints "Hello, World!" to the screen, showing how to display text in Java.
 
